@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>sōzō card · back</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  @page { size: 3.5in 2in; margin: 0; }
+  @media print { body { zoom: .32; } }
+  .card { --cell: 75px; width: 1050px; height: 600px; padding: 56px 64px; display: grid; grid-template-columns: 1fr 250px; gap: 48px; }
+  .label { --ls: 17px; color: var(--fuji); }
+  .h { font-size: 44px; margin: 14px 0 24px; }
+  .steps { --sg: 10px; font-size: 22px; }
+  .l2 { margin-top: 22px; font-size: 22px; width: fit-content; }
+  .side { display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; }
+  .qr { width: 220px; height: 220px; padding: 18px; background: #fff; border-radius: 18px; }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .url { font-size: 20px; font-weight: 600; margin-top: 14px; }
+  .pill { --ps: 15px; }
+  .meta { font-size: 15px; color: var(--grey); line-height: 1.5; }
+</style></head>
+<body>
+<div class="art card grid">
+  <div>
+    <p class="label">Not an afterthought · round one</p>
+    <h2 class="h">A free 45-min<br>brand <em>check-up.</em></h2>
+    <ul class="steps">
+      <li><b>01</b><span>3 fixes you can make this week</span></li>
+      <li><b>02</b><span>1 finished design, yours to keep</span></li>
+      <li><b>03</b><span>For owner-run food businesses</span></li>
+    </ul>
+    <p class="l2">[ same offer, second language ]<small>needs native-speaker review</small></p>
+  </div>
+  <div class="side">
+    <span class="pill pill-ink"><span class="dot"></span>10 spots · Jan–Feb</span>
+    <div>
+      <div class="qr"><img src="assets/qr-sessions.svg" alt="QR code to sozo.vision/sessions"></div>
+      <p class="url">sozo.vision/sessions</p>
+    </div>
+    <p class="meta">studio@sozo.vision<br>@sozo_vision</p>
+  </div>
+</div>
+</body></html>
