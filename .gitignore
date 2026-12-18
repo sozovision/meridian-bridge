@@ -42,3 +42,7 @@ pnpm-debug.log*
 .vercel/
 supabase/.temp/
 supabase/.branches/
+
+# Local AI tool settings
+.claude/
+.warp/
