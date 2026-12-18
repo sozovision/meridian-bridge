@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "google-drive": {
+      "command": "npx",
+      "args": ["-y", "@piotr-agier/google-drive-mcp@2.13.0"],
+      "env": {
+        "GOOGLE_DRIVE_MCP_SCOPES": "drive.readonly",
+        "GOOGLE_DRIVE_OAUTH_CREDENTIALS": "/Users/cherryhou/.config/google-drive-mcp/miio-design-lab/gcp-oauth.keys.json",
+        "GOOGLE_DRIVE_MCP_TOKEN_PATH": "/Users/cherryhou/.config/google-drive-mcp/miio-design-lab/tokens.json",
+        "GOOGLE_DRIVE_MCP_AUTH_PORT": "3500"
+      }
+    }
+  }
+}
